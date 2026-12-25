@@ -1,0 +1,13 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"discourse-desc": "MediaWiki صفحیاں وچ Discourse سائٹاں توں ڄاݨکاری شامل کرݨ کیتے Lua ماڈیول۔",
+	"discourse-reply-count": "$1 جواب",
+	"discourse-tag-list": "ٹیگ: $1",
+	"discourse-no-tags": "کُئی ٹیگ کائنی",
+	"discourse-going-count": "$1 ویندے پئے ہِن",
+	"discourse-site-not-found": "Discourse سائٹ '$1' ترتیب کائنی ݙتی ڳئی۔"
+}
